@@ -1,0 +1,21 @@
+Generated 25/500 records
+Generated 50/500 records
+Generated 75/500 records
+Generated 100/500 records
+Generated 125/500 records
+Generated 150/500 records
+Generated 175/500 records
+Generated 200/500 records
+Generated 225/500 records
+Generated 250/500 records
+Generated 275/500 records
+Generated 300/500 records
+Generated 325/500 records
+Generated 350/500 records
+Generated 375/500 records
+Generated 400/500 records
+Generated 425/500 records
+Generated 450/500 records
+Generated 475/500 records
+Generated 500/500 records
+Completed 500 cases in 16.08 seconds. Output: /mnt/data/output.csv

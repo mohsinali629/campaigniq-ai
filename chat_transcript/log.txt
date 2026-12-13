@@ -1,0 +1,61 @@
+## [2026-12-13T03:25+05:00] SESSION START
+
+tool=ChatGPT
+model=GPT-6.2 (product model name; exact runtime identifier unavailable)
+Repo Root: /mnt/data/orchestrate_prototype (provisional local source, not official checkout)
+Branch: unavailable; official repository clone failed
+Worktree: provisional source directory
+Timestamp precision: minute, from the conversation context; later actions occurred in the same turn.
+
+## [2026-12-13T03:25+05:00] Challenge research and prototype implementation
+
+User Prompt:
+[Summary of actual user turn, not verbatim.] The participant supplied the HackerRank Orchestrate December 2026 challenge links, described the campaign allocation task, the agent and evaluator requirements, the three requested submission artifacts, and asked for analysis, competitive strategy, working code, predictions, and a chat transcript. The participant also asked whether professional user/agent dialogue could be generated for scoring. Earlier in this conversation the participant requested a senior engineering approach that actually builds, tests and debugs rather than only making suggestions.
+
+Agent Response Summary:
+The agent verified official scoring, deadlines and the README/AGENTS.md instructions. It declined to manufacture a transcript and chose to preserve actual work instead. Since the official dataset and full problem statement could not be obtained, it implemented a provisional normalized-evidence engine and bounded tool-calling agent, with a distinct evaluator and synthetic tests. It did not generate or claim to have generated the 500 scored predictions, or claim to have tested a live model. The design deliberately avoids guessed official nested JSON fields and labels.
+
+Actions:
+- Opened the supplied official HackerRank help, challenge and GitHub links; direct opens failed. Search retrieved the official help article, repository README and AGENTS.md.
+- Ran git ls-remote against the official repository; GitHub DNS resolution failed. Attempted to retrieve the problem statement and marketing_requests.csv directly, and to download the GitHub archive; retrieval failed. No official dataset was available locally.
+- Verified the CSV header and 500-row requirement from the repository README; recorded that the nested schema and actual data remain unavailable.
+- Implemented engine.py with completed cohort selection, integer-cent mixed-integer optimization, spend caps, fulfillment caps, guardrail constraint and post-solve validation.
+- Implemented evidence.py for read-only schema inspection, case-filtered SQLite querying, local media inspection and completed A/B arm metrics.
+- Implemented agent.py with configurable model API, bounded tools, evidence-referenced advisory suggestions, explicit model failure fallback and proposed-test validation.
+- Implemented evaluator.py, CLI, synthetic fixtures, setup instructions and local tests.
+- First test run: 33 passed. Code review tightened model context and proposed-test shared spending constraints; added a regression test. Second run: 34 passed. Added exhaustive small-budget comparison and actual video frame decoding tests. Final run: 36 passed.
+- Ran the CLI on one explicitly synthetic case: partial verdict, zero numerical errors, model advice unavailable. No paid model requests or official scored cases run.
+- Packaged provisional code and this development-log draft. Official raw coding session trace export was not available in the build environment. No invented raw trace or participant interaction has been included.
+
+Context:
+tool=ChatGPT
+model=GPT-6.2 (product model name; exact runtime identifier unavailable)
+Official problem_statement.md, dataset/ and raw exported coding-agent session are outstanding. This log is a genuine summarized development entry, not a complete exported transcript or a finished submission. The participant must review, preserve original prompts and append future real turns; export actual chat/session traces from the tools used.
+
+## [2026-12-12T22:50:55+00:00] Official starter repository integration and release (timestamp recorded at packaging)
+
+User Prompt:
+here is the official starter repo
+[Actual attached filename: hackerrank-orchestrate-december26-main.zip. The preceding user turn requested the complete code ZIP, generated predictions, and genuine chat/trace package. Earlier dialogue is summarized above.]
+
+Agent Response Summary:
+Integrated the supplied official repository and produced the complete 500-record output using its real data. Read AGENTS.md, SUBMISSION.md, agent_trace_instructions.md, problem_statement.md and dataset/output_json.md. Replaced the provisional adapter with an indexed read-only corpus tool, case-specific cutoff selection, exact event reconstruction, scope and signed cap checks, a semantic creative advisor, qualified-outcome allocator and independent evaluator. Reviewed local image and video contact sheets and served windows using GPT-6.2. Chose offline reproducibility because no external model credentials were available; precomputed visual observations are keyed to content hashes, not case labels. Runtime external API calls were zero. The official hidden score is not available. No invented user dialogue or raw tool trace is included.
+
+Actions:
+- Extracted the supplied archive and inspected 500 scored requests, 37 sample requests, 30 campaign briefs, eight SQLite tables/databases, media, and the exact output schema.
+- Inspected 88 media paths (60 image paths, 28 video paths) and served video windows; cached 84 unique content hashes (56 image hashes, 28 video hashes) with observable creative details. Implemented actual image reading and video frame decoding; enforce hash and timestamp checks.
+- Implemented data.py, semantics.py, planner.py, comparisons.py, creative.py, agent.py and CLI in the official code directory. Used qualified settled results instead of clicks, avoided peer spending and future-dated evidence, enforced per-ad/scope/shared limits and indivisible reservations, and considered experiment cost, distinct sample and settlement date.
+- Ran sample allocations against the worked plans: 37/37 exact allocation/budget matches. The sample answers are read only in the regression test suite, not by the prediction agent.
+- First full execution logged 500 completed cases, but the file was corrupted by concurrent environment snapshotting. Detected via CSV parsing; regenerated synchronously. No manual CSV edits.
+- Reviewed edge cases and fixed abbreviated product contribution terms, test-result deadline separate from rollout deadline, signed sample sizing and named peer creative retrieval. Fixed a peer-scene citation mismatch. Re-ran full agent each time.
+- First evaluator attempt raised a KeyError for the absent secondary measurement-definition field; corrected independent evaluator to handle optional fields. Subsequent full evaluation passed 500/500 automated invariant checks. Qualitative suggestions remain ungraded by official judges.
+- Ran `python -m pytest -q code/tests`: 53 passed (37 sample allocation tests and 16 regression tests). Final run generated 500 records in 16.08 seconds, 497 with funding and 3 fully deferred. Output and trace decision objects match exactly. Evaluator passed all 500 cases.
+- Staged code ZIP excluding caches, corpus, installed dependencies and generated CSV. Extracted archive to a clean code directory and reran using supplied dataset; reproduced output.csv byte-for-byte. Verified package sizes and ZIP integrity.
+
+Context:
+tool=ChatGPT (hosted chat and sandbox terminal)
+model=GPT-6.2 (product name; exact internal runtime identifier not exposed)
+Repo Root: /mnt/data/hackerrank-orchestrate-december26-main (extracted official release)
+Branch: no Git checkout metadata; ZIP extract
+Worktree: extracted release
+The original hosted chat session structured export is not accessible to this sandbox. This log is a labeled development summary, and the inner archive contains actual terminal output excerpts and visible conversation excerpts, not a raw session export. The participant should add the genuine hosted-chat export after the session ends if the product supports it. The scored campaign-agent JSONL is separate, inside code.zip. No secret values or unrelated sessions included.
